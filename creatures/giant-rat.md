@@ -8,9 +8,9 @@ giant rat is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 3d15+19     |
+| Hit Points     | 22-64     |
 | Mana           | 0   |
-| Stamina        | 1d20+45|
+| Stamina        | 46-65|
 | Strength       | 32-74    |
 | Dexterity      | 46-65    |
 | Intelligence   | 16-30    |

@@ -8,9 +8,9 @@ liche is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d30+105     |
-| Mana           | 1d30+275   |
-| Stamina        | 1d20+65|
+| Hit Points     | 106-135     |
+| Mana           | 276-305   |
+| Stamina        | 66-85|
 | Strength       | 106-135    |
 | Dexterity      | 66-85    |
 | Intelligence   | 176-205    |

@@ -8,7 +8,7 @@ reaper is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d15+145     |
+| Hit Points     | 146-160     |
 | Mana           | 0   |
 | Stamina        | 0|
 | Strength       | 66-80    |

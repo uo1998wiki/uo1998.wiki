@@ -8,9 +8,9 @@ gorilla is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 3d15+50     |
+| Hit Points     | 53-95     |
 | Mana           | 0   |
-| Stamina        | 1d30+35|
+| Stamina        | 36-65|
 | Strength       | 53-95    |
 | Dexterity      | 36-55    |
 | Intelligence   | 36-60    |

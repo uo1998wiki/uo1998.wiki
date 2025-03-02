@@ -8,9 +8,9 @@ cow is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 5d9+40     |
+| Hit Points     | 45-85     |
 | Mana           | 0   |
-| Stamina        | 2d13+30|
+| Stamina        | 32-56|
 | Strength       | 42-76    |
 | Dexterity      | 26-45    |
 | Intelligence   | 2-10    |

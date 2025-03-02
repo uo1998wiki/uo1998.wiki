@@ -8,9 +8,9 @@ dragon is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d400+700     |
-| Mana           | 1d100+250   |
-| Stamina        | 1d10+85|
+| Hit Points     | 701-1100     |
+| Mana           | 251-350   |
+| Stamina        | 86-95|
 | Strength       | 296-325    |
 | Dexterity      | 86-105    |
 | Intelligence   | 136-175    |

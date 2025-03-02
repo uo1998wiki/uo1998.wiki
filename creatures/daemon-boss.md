@@ -8,9 +8,9 @@ daemon boss is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d400+400     |
-| Mana           | 1d100+450   |
-| Stamina        | 1d100+155|
+| Hit Points     | 401-800     |
+| Mana           | 451-550   |
+| Stamina        | 156-255|
 | Strength       | 386-585    |
 | Dexterity      | 77-155    |
 | Intelligence   | 226-525    |

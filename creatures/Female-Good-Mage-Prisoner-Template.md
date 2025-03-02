@@ -44,6 +44,6 @@ Random Upper Scroll (x2)
 ## Notes
 
 - **Alignment**: Neutral
-- **Notoriety**: 20d4-20
+- **Notoriety**: 0-60
 - **Difficulty**: N/A
 - **Spawn Region**: N/A

@@ -52,6 +52,6 @@ Random Upper Scroll (x2)
 ## Notes
 
 - **Alignment**: Neutral
-- **Notoriety**: !2d30+15
+- **Notoriety**: 17-75
 - **Difficulty**: N/A
 - **Spawn Region**: { CITY 0 DUELPIT 0 FIGHTERSMALL 0 FIGHTERMEDIUM 0 FIGHTERLARGE 0 FIGHTER 0 }

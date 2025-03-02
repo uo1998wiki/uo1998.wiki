@@ -61,6 +61,6 @@ Random Upper Scroll (x2)
 ## Notes
 
 - **Alignment**: Neutral
-- **Notoriety**: !2d30+15
+- **Notoriety**: 17-75
 - **Difficulty**: N/A
 - **Spawn Region**: { DOCKS 0 FISHING 0 FISHERMAN 0 FISHERMANSMALL 0 FISHERMANMEDIUM 0 FISHERMANLARGE 0 FISHER 0 }

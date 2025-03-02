@@ -48,6 +48,6 @@ Random Upper Scroll (x2)
 ## Notes
 
 - **Alignment**: Neutral
-- **Notoriety**: 2d30-77
+- **Notoriety**: -75--17
 - **Difficulty**: N/A
 - **Spawn Region**: { DOCKS 0 CITY_BUCDEN 0 PIRATESMALL 0 PIRATEMEDIUM 0 PIRATELARGE 0 PIRATE 0 }

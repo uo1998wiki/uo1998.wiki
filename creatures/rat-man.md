@@ -8,9 +8,9 @@ rat-man is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d20+95     |
-| Mana           | 1d25+35   |
-| Stamina        | 1d20+80|
+| Hit Points     | 96-115     |
+| Mana           | 36-60   |
+| Stamina        | 81-100|
 | Strength       | 96-120    |
 | Dexterity      | 81-100    |
 | Intelligence   | 36-60    |

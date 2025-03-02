@@ -8,9 +8,9 @@ sea serpent is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 3d20+165     |
-| Mana           | 3d15+50   |
-| Stamina        | 3d10+55|
+| Hit Points     | 168-225     |
+| Mana           | 53-95   |
+| Stamina        | 58-85|
 | Strength       | 168-225    |
 | Dexterity      | 58-85    |
 | Intelligence   | 53-95    |

@@ -8,9 +8,9 @@ wisp is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d30+195     |
-| Mana           | 1d30+195   |
-| Stamina        | 1d30+95|
+| Hit Points     | 196-225     |
+| Mana           | 196-225   |
+| Stamina        | 96-125|
 | Strength       | 196-225    |
 | Dexterity      | 196-225    |
 | Intelligence   | 196-225    |

@@ -8,9 +8,9 @@ skeleton is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d25+55     |
+| Hit Points     | 56-80     |
 | Mana           | 0   |
-| Stamina        | 1d20+55|
+| Stamina        | 56-75|
 | Strength       | 56-80    |
 | Dexterity      | 56-75    |
 | Intelligence   | 16-40    |

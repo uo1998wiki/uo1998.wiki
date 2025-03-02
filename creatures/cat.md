@@ -8,9 +8,9 @@ cat is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 6d2+5     |
+| Hit Points     | 11-17     |
 | Mana           | 0   |
-| Stamina        | 15d3+25|
+| Stamina        | 40-70|
 | Strength       | 10-18    |
 | Dexterity      | 26-45    |
 | Intelligence   | 6-30    |

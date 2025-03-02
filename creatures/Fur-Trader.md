@@ -81,6 +81,6 @@ Random Upper Scroll (x2)
 ## Notes
 
 - **Alignment**: Neutral
-- **Notoriety**: !2d30+15
+- **Notoriety**: 17-75
 - **Difficulty**: N/A
 - **Spawn Region**: { FURRIER 0 FURTRADER 0 TANNER 0 }

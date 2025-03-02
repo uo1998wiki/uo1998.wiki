@@ -56,6 +56,6 @@ Random Upper Scroll (x2)
 ## Notes
 
 - **Alignment**: Neutral
-- **Notoriety**: !2d30+15
+- **Notoriety**: 17-75
 - **Difficulty**: N/A
 - **Spawn Region**: { ABBEY 0 LIBRARY 0 SCRIBESMALL 0 SCRIBEMEDIUM 0 SCRIBELARGE 0 SCRIBE 0 }

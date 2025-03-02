@@ -8,9 +8,9 @@ water elemental is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d30+125     |
-| Mana           | 1d25+70   |
-| Stamina        | 1d20+65|
+| Hit Points     | 126-155     |
+| Mana           | 71-95   |
+| Stamina        | 66-85|
 | Strength       | 126-155    |
 | Dexterity      | 66-85    |
 | Intelligence   | 71-95    |

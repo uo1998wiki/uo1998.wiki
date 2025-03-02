@@ -10,7 +10,7 @@ goat is a creature found in the world of UO: 1998.
 |----------------|----------|
 | Hit Points     | 21-29     |
 | Mana           | 0   |
-| Stamina        | 5d3+35|
+| Stamina        | 40-50|
 | Strength       | 21-29    |
 | Dexterity      | 37-47    |
 | Intelligence   | 7-15    |

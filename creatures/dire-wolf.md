@@ -8,9 +8,9 @@ dire wolf is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d25+95     |
-| Mana           | 1d25+70   |
-| Stamina        | 1d25+90|
+| Hit Points     | 96-120     |
+| Mana           | 71-95   |
+| Stamina        | 91-115|
 | Strength       | 96-120    |
 | Dexterity      | 81-105    |
 | Intelligence   | 36-60    |

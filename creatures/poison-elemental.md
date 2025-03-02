@@ -8,9 +8,9 @@ poison elemental is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d90+425     |
-| Mana           | 1d125+270   |
-| Stamina        | 1d20+165|
+| Hit Points     | 426-515     |
+| Mana           | 271-395   |
+| Stamina        | 166-185|
 | Strength       | 326-415    |
 | Dexterity      | 166-185    |
 | Intelligence   | 91-165    |

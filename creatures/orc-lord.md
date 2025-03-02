@@ -8,9 +8,9 @@ orc lord is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d35+110     |
-| Mana           | 1d25+85   |
-| Stamina        | 1d35+100|
+| Hit Points     | 111-145     |
+| Mana           | 86-110   |
+| Stamina        | 101-135|
 | Strength       | 100-270    |
 | Dexterity      | 94-190    |
 | Intelligence   | 64-160    |

@@ -8,9 +8,9 @@ gazer is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d30+85     |
-| Mana           | 1d15+40   |
-| Stamina        | 1d20+45|
+| Hit Points     | 86-115     |
+| Mana           | 41-55   |
+| Stamina        | 46-65|
 | Strength       | 96-125    |
 | Dexterity      | 86-105    |
 | Intelligence   | 41-65    |

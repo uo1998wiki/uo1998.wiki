@@ -8,9 +8,9 @@ corpser is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d25+55     |
+| Hit Points     | 56-80     |
 | Mana           | 0   |
-| Stamina        | 1d25+25|
+| Stamina        | 26-50|
 | Strength       | 56-80    |
 | Dexterity      | 26-45    |
 | Intelligence   | 26-40    |

@@ -8,9 +8,9 @@ pig is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 3d15+20     |
+| Hit Points     | 23-65     |
 | Mana           | 0   |
-| Stamina        | 3d15+20|
+| Stamina        | 23-65|
 | Strength       | 22-64    |
 | Dexterity      | 22-64    |
 | Intelligence   | 26-33    |

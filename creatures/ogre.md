@@ -8,9 +8,9 @@ ogre is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d30+165     |
+| Hit Points     | 166-195     |
 | Mana           | 0   |
-| Stamina        | 1d20+45|
+| Stamina        | 46-65|
 | Strength       | 166-195    |
 | Dexterity      | 46-65    |
 | Intelligence   | 46-70    |

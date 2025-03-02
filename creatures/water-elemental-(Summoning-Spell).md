@@ -8,9 +8,9 @@ water elemental (Summoning Spell) is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d20+115     |
-| Mana           | 1d15+60   |
-| Stamina        | 1d10+55|
+| Hit Points     | 116-135     |
+| Mana           | 61-75   |
+| Stamina        | 56-65|
 | Strength       | 116-135    |
 | Dexterity      | 56-65    |
 | Intelligence   | 61-75    |

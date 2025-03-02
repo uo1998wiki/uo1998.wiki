@@ -8,9 +8,9 @@ alligator is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d25+75     |
+| Hit Points     | 76-100     |
 | Mana           | 0   |
-| Stamina        | 1d20+45|
+| Stamina        | 46-65|
 | Strength       | 76-100    |
 | Dexterity      | 6-25    |
 | Intelligence   | 11-20    |

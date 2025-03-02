@@ -8,9 +8,9 @@ dragon boss is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d400+700     |
-| Mana           | 1d300+250   |
-| Stamina        | 1d90+85|
+| Hit Points     | 701-1100     |
+| Mana           | 251-550   |
+| Stamina        | 86-175|
 | Strength       | 496-585    |
 | Dexterity      | 86-175    |
 | Intelligence   | 436-525    |

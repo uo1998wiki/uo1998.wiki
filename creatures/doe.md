@@ -8,9 +8,9 @@ doe is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 6d4+25     |
+| Hit Points     | 31-49     |
 | Mana           | 0   |
-| Stamina        | 6d3+35|
+| Stamina        | 41-53|
 | Strength       | 21-51    |
 | Dexterity      | 47-77    |
 | Intelligence   | 17-47    |

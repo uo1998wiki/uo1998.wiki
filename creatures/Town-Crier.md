@@ -48,6 +48,6 @@ Random Upper Scroll (x2)
 ## Notes
 
 - **Alignment**: Neutral
-- **Notoriety**: 127d1
+- **Notoriety**: 127-127
 - **Difficulty**: N/A
 - **Spawn Region**: CITY 0

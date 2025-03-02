@@ -8,9 +8,9 @@ ogre lord is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d90+665     |
+| Hit Points     | 666-755     |
 | Mana           | 0   |
-| Stamina        | 1d90+85|
+| Stamina        | 86-175|
 | Strength       | 267-445    |
 | Dexterity      | 66-75    |
 | Intelligence   | 46-70    |

@@ -8,9 +8,9 @@ headless is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d25+25     |
-| Mana           | 1d15+15   |
-| Stamina        | 1d20+35|
+| Hit Points     | 26-50     |
+| Mana           | 16-30   |
+| Stamina        | 36-55|
 | Strength       | 26-50    |
 | Dexterity      | 36-55    |
 | Intelligence   | 16-30    |

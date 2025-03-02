@@ -48,6 +48,6 @@ Random Upper Scroll (x2)
 ## Notes
 
 - **Alignment**: Neutral
-- **Notoriety**: !2d30+15
+- **Notoriety**: 17-75
 - **Difficulty**: N/A
 - **Spawn Region**: { PRISON 0 JAILORSMALL 0 JAILORMEDIUM 0 JAILORLARGE 0 JAILOR 0 JAIL 0 }

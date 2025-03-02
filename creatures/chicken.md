@@ -8,9 +8,9 @@ chicken is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 2d4     |
+| Hit Points     | 2-8     |
 | Mana           | 0   |
-| Stamina        | 15d3+15|
+| Stamina        | 30-60|
 | Strength       | 6-10    |
 | Dexterity      | 16-25    |
 | Intelligence   | 1-5    |

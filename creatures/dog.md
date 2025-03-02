@@ -8,9 +8,9 @@ dog is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 3d4+25     |
+| Hit Points     | 28-37     |
 | Mana           | 0   |
-| Stamina        | 6d4+25|
+| Stamina        | 31-49|
 | Strength       | 27-37    |
 | Dexterity      | 28-43    |
 | Intelligence   | 29-37    |

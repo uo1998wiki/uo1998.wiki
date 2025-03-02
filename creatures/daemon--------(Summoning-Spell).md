@@ -8,9 +8,9 @@ daemon        (Summoning Spell) is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d20+165     |
-| Mana           | 1d15+90   |
-| Stamina        | 1d10+65|
+| Hit Points     | 166-185     |
+| Mana           | 91-105   |
+| Stamina        | 66-75|
 | Strength       | 266-285    |
 | Dexterity      | 266-275    |
 | Intelligence   | 291-305    |

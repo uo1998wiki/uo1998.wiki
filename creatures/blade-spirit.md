@@ -10,7 +10,7 @@ blade spirit is a creature found in the world of UO: 1998.
 |----------------|----------|
 | Hit Points     | 200     |
 | Mana           | 0   |
-| Stamina        | STR|
+| Stamina        | 75|
 | Strength       | 75    |
 | Dexterity      | 75    |
 | Intelligence   | 100    |

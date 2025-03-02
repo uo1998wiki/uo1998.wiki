@@ -8,9 +8,9 @@ sheep is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 2d15+19     |
+| Hit Points     | 21-49     |
 | Mana           | 0   |
-| Stamina        | 1d20+35|
+| Stamina        | 36-55|
 | Strength       | 21-49    |
 | Dexterity      | 36-45    |
 | Intelligence   | 16-20    |

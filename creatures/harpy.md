@@ -8,9 +8,9 @@ harpy is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d25+95     |
-| Mana           | 1d25+50   |
-| Stamina        | 1d25+85|
+| Hit Points     | 96-120     |
+| Mana           | 51-75   |
+| Stamina        | 86-110|
 | Strength       | 96-120    |
 | Dexterity      | 86-110    |
 | Intelligence   | 51-75    |

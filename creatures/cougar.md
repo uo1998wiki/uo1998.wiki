@@ -8,9 +8,9 @@ cougar is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d25+55     |
+| Hit Points     | 56-80     |
 | Mana           | 0   |
-| Stamina        | 1d20+65|
+| Stamina        | 66-85|
 | Strength       | 56-80    |
 | Dexterity      | 66-85    |
 | Intelligence   | 26-50    |

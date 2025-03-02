@@ -8,9 +8,9 @@ drakes is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d400+500     |
-| Mana           | 1d120+85   |
-| Stamina        | 1d20+42|
+| Hit Points     | 501-900     |
+| Mana           | 86-205   |
+| Stamina        | 43-62|
 | Strength       | 201-230    |
 | Dexterity      | 133-152    |
 | Intelligence   | 101-140    |

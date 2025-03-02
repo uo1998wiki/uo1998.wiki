@@ -54,6 +54,6 @@ Random Upper Scroll (x2)
 ## Notes
 
 - **Alignment**: Neutral
-- **Notoriety**: !2d30+15
+- **Notoriety**: 17-75
 - **Difficulty**: N/A
 - **Spawn Region**: { CITY 0 GYPSYSMALL 0 GYPSYMEDIUM 0 GYPSYLARGE 0 GYPSY 0 }

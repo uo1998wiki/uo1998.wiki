@@ -8,9 +8,9 @@ orc captain is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d35+110     |
-| Mana           | 1d25+85   |
-| Stamina        | 1d35+100|
+| Hit Points     | 111-145     |
+| Mana           | 86-110   |
+| Stamina        | 101-135|
 | Strength       | 111-145    |
 | Dexterity      | 101-135    |
 | Intelligence   | 86-110    |

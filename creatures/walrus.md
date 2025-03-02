@@ -8,9 +8,9 @@ walrus is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 2d5+19     |
+| Hit Points     | 21-29     |
 | Mana           | 0   |
-| Stamina        | 1d10+45|
+| Stamina        | 46-55|
 | Strength       | 21-29    |
 | Dexterity      | 46-55    |
 | Intelligence   | 16-20    |

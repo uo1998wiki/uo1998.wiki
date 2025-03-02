@@ -8,9 +8,9 @@ dolphin is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 2d15+19     |
+| Hit Points     | 21-49     |
 | Mana           | 0   |
-| Stamina        | 25d3+65|
+| Stamina        | 90-140|
 | Strength       | 21-49    |
 | Dexterity      | 66-85    |
 | Intelligence   | 16-30    |

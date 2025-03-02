@@ -8,9 +8,9 @@ blood elemental is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d90+325     |
-| Mana           | 1d125+90   |
-| Stamina        | 1d20+65|
+| Hit Points     | 326-415     |
+| Mana           | 91-215   |
+| Stamina        | 66-85|
 | Strength       | 326-415    |
 | Dexterity      | 66-85    |
 | Intelligence   | 91-215    |

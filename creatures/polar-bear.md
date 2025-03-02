@@ -8,9 +8,9 @@ polar bear is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d25+115     |
+| Hit Points     | 116-140     |
 | Mana           | 0   |
-| Stamina        | 1d25+80|
+| Stamina        | 81-105|
 | Strength       | 116-140    |
 | Dexterity      | 81-105    |
 | Intelligence   | 26-50    |

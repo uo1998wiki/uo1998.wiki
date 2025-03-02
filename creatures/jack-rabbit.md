@@ -8,9 +8,9 @@ jack rabbit is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 4d2     |
+| Hit Points     | 4-8     |
 | Mana           | 0   |
-| Stamina        | 15d3+25|
+| Stamina        | 40-70|
 | Strength       | 6-10    |
 | Dexterity      | 26-38    |
 | Intelligence   | 6-14    |

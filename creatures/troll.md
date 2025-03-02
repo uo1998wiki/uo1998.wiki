@@ -8,9 +8,9 @@ troll is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d30+175     |
+| Hit Points     | 176-205     |
 | Mana           | 0   |
-| Stamina        | 1d20+45|
+| Stamina        | 46-65|
 | Strength       | 176-205    |
 | Dexterity      | 46-65    |
 | Intelligence   | 46-70    |

@@ -8,9 +8,9 @@ lizardman is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d25+85     |
+| Hit Points     | 86-110     |
 | Mana           | 0   |
-| Stamina        | 1d20+75|
+| Stamina        | 76-95|
 | Strength       | 96-120    |
 | Dexterity      | 86-105    |
 | Intelligence   | 36-60    |

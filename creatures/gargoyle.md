@@ -8,9 +8,9 @@ gargoyle is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d30+145     |
-| Mana           | 1d25+80   |
-| Stamina        | 1d20+75|
+| Hit Points     | 146-175     |
+| Mana           | 81-105   |
+| Stamina        | 76-95|
 | Strength       | 146-175    |
 | Dexterity      | 76-95    |
 | Intelligence   | 81-105    |

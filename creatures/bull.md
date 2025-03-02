@@ -8,9 +8,9 @@ bull is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 2d18+75     |
+| Hit Points     | 77-111     |
 | Mana           | 0   |
-| Stamina        | 1d20+55|
+| Stamina        | 56-75|
 | Strength       | 77-111    |
 | Dexterity      | 56-75    |
 | Intelligence   | 47-75    |

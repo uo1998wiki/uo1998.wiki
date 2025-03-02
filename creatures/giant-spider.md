@@ -8,9 +8,9 @@ giant spider is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d25+75     |
-| Mana           | 1d25+35   |
-| Stamina        | 1d20+75|
+| Hit Points     | 76-100     |
+| Mana           | 36-60   |
+| Stamina        | 76-95|
 | Strength       | 76-100    |
 | Dexterity      | 76-95    |
 | Intelligence   | 36-60    |

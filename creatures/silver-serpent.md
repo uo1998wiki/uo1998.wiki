@@ -8,9 +8,9 @@ silver serpent is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d20+25     |
-| Mana           | 1d15+25   |
-| Stamina        | 1d10+45|
+| Hit Points     | 26-45     |
+| Mana           | 26-40   |
+| Stamina        | 46-55|
 | Strength       | 61-80    |
 | Dexterity      | 51-65    |
 | Intelligence   | 11-20    |

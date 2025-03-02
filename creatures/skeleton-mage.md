@@ -8,9 +8,9 @@ skeleton mage is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d25+75     |
-| Mana           | 1d50+70   |
-| Stamina        | 1d20+55|
+| Hit Points     | 76-100     |
+| Mana           | 71-120   |
+| Stamina        | 56-75|
 | Strength       | 76-100    |
 | Dexterity      | 56-75    |
 | Intelligence   | 86-110    |

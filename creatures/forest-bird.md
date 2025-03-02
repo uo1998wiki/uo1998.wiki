@@ -8,9 +8,9 @@ forest bird is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 3d2     |
+| Hit Points     | 3-6     |
 | Mana           | 0   |
-| Stamina        | 25d3+25|
+| Stamina        | 50-100|
 | Strength       | 1-4    |
 | Dexterity      | 26-35    |
 | Intelligence   | 1-4    |

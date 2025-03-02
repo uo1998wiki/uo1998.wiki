@@ -8,9 +8,9 @@ eagle is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 5d3+25     |
+| Hit Points     | 30-40     |
 | Mana           | 0   |
-| Stamina        | 25d3+35|
+| Stamina        | 60-110|
 | Strength       | 31-47    |
 | Dexterity      | 36-60    |
 | Intelligence   | 8-20    |

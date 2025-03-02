@@ -8,9 +8,9 @@ mongbat is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d25+55     |
-| Mana           | 1d25+25   |
-| Stamina        | 1d20+60|
+| Hit Points     | 56-80     |
+| Mana           | 26-50   |
+| Stamina        | 61-80|
 | Strength       | 56-80    |
 | Dexterity      | 61-80    |
 | Intelligence   | 26-50    |

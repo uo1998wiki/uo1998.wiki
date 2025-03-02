@@ -48,6 +48,6 @@ Random Upper Scroll (x2)
 ## Notes
 
 - **Alignment**: Neutral
-- **Notoriety**: !20d4+20
+- **Notoriety**: 40-100
 - **Difficulty**: N/A
 - **Spawn Region**: { CITY 0 LBCASTLE 0 NOBLESMALL 0 NOBLEMEDIUM 0 NOBLELARGE 0 NOBLE 0 }

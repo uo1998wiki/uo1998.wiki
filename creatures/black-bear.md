@@ -8,9 +8,9 @@ black bear is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d25+75     |
+| Hit Points     | 76-100     |
 | Mana           | 0   |
-| Stamina        | 1d20+55|
+| Stamina        | 56-75|
 | Strength       | 76-100    |
 | Dexterity      | 56-75    |
 | Intelligence   | 11-14    |

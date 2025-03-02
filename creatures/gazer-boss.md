@@ -8,9 +8,9 @@ gazer boss is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d30+185     |
-| Mana           | 1d95+190   |
-| Stamina        | 1d20+45|
+| Hit Points     | 186-215     |
+| Mana           | 191-285   |
+| Stamina        | 46-65|
 | Strength       | 96-125    |
 | Dexterity      | 86-105    |
 | Intelligence   | 91-185    |

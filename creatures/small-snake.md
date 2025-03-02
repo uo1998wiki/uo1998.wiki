@@ -8,9 +8,9 @@ small snake is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 3d5+19     |
+| Hit Points     | 22-34     |
 | Mana           | 0   |
-| Stamina        | 1d10+15|
+| Stamina        | 16-25|
 | Strength       | 22-34    |
 | Dexterity      | 16-25    |
 | Intelligence   | 6-10    |

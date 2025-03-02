@@ -86,6 +86,6 @@ Random Upper Scroll (x2)
 ## Notes
 
 - **Alignment**: Neutral
-- **Notoriety**: !2d30+15
+- **Notoriety**: 17-75
 - **Difficulty**: N/A
 - **Spawn Region**: { ARCHITECT 0 TOWNHALL 0 WOODWORKER 0 CARPENTER 0 }

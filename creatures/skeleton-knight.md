@@ -8,9 +8,9 @@ skeleton knight is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d55+95     |
+| Hit Points     | 96-150     |
 | Mana           | 0   |
-| Stamina        | 1d20+75|
+| Stamina        | 76-95|
 | Strength       | 96-150    |
 | Dexterity      | 76-95    |
 | Intelligence   | 36-60    |

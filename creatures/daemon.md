@@ -8,9 +8,9 @@ daemon is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d30+275     |
-| Mana           | 1d25+375   |
-| Stamina        | 1d20+75|
+| Hit Points     | 276-305     |
+| Mana           | 376-400   |
+| Stamina        | 76-95|
 | Strength       | 276-305    |
 | Dexterity      | 76-95    |
 | Intelligence   | 101-125    |

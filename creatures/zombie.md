@@ -8,9 +8,9 @@ zombie is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d25+45     |
-| Mana           | 1d15+25   |
-| Stamina        | 1d20+30|
+| Hit Points     | 46-70     |
+| Mana           | 26-40   |
+| Stamina        | 31-50|
 | Strength       | 46-70    |
 | Dexterity      | 31-50    |
 | Intelligence   | 26-40    |

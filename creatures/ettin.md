@@ -8,9 +8,9 @@ ettin is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d30+135     |
+| Hit Points     | 136-165     |
 | Mana           | 0   |
-| Stamina        | 1d20+55|
+| Stamina        | 56-75|
 | Strength       | 136-165    |
 | Dexterity      | 56-75    |
 | Intelligence   | 31-55    |

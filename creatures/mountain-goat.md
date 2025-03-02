@@ -8,9 +8,9 @@ mountain goat is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 3d15+19     |
+| Hit Points     | 22-64     |
 | Mana           | 0   |
-| Stamina        | 1d20+55|
+| Stamina        | 56-75|
 | Strength       | 22-64    |
 | Dexterity      | 56-75    |
 | Intelligence   | 16-30    |

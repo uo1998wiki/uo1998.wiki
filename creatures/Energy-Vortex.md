@@ -10,7 +10,7 @@ Energy Vortex is a creature found in the world of UO: 1998.
 |----------------|----------|
 | Hit Points     | 900     |
 | Mana           | 0   |
-| Stamina        | STR|
+| Stamina        | 100|
 | Strength       | 100    |
 | Dexterity      | 200    |
 | Intelligence   | 100    |

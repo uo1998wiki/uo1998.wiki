@@ -8,9 +8,9 @@ lich lord is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d90+415     |
-| Mana           | 1d90+565   |
-| Stamina        | 1d20+95|
+| Hit Points     | 416-505     |
+| Mana           | 566-655   |
+| Stamina        | 96-115|
 | Strength       | 416-505    |
 | Dexterity      | 96-115    |
 | Intelligence   | 566-655    |

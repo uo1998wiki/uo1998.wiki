@@ -8,9 +8,9 @@ panther is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d25+60     |
+| Hit Points     | 61-85     |
 | Mana           | 0   |
-| Stamina        | 1d20+85|
+| Stamina        | 86-105|
 | Strength       | 61-85    |
 | Dexterity      | 86-105    |
 | Intelligence   | 26-50    |

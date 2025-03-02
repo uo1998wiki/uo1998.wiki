@@ -8,9 +8,9 @@ slimes is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 3d5+15     |
-| Mana           | 1d5+15   |
-| Stamina        | 1d6+15|
+| Hit Points     | 18-30     |
+| Mana           | 16-20   |
+| Stamina        | 16-21|
 | Strength       | 22-34    |
 | Dexterity      | 16-21    |
 | Intelligence   | 16-20    |

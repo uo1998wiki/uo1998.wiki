@@ -8,9 +8,9 @@ pack horse is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 4d20+40     |
+| Hit Points     | 44-120     |
 | Mana           | 0   |
-| Stamina        | 1d20+35|
+| Stamina        | 36-55|
 | Strength       | 44-120    |
 | Dexterity      | 36-55    |
 | Intelligence   | 6-10    |

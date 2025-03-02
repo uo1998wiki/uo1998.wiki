@@ -8,9 +8,9 @@ grizzly bear is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 1d30+125     |
+| Hit Points     | 126-155     |
 | Mana           | 0   |
-| Stamina        | 1d25+80|
+| Stamina        | 81-105|
 | Strength       | 126-155    |
 | Dexterity      | 81-105    |
 | Intelligence   | 16-40    |

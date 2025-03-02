@@ -8,9 +8,9 @@ town rat is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 4d3+5     |
+| Hit Points     | 9-17     |
 | Mana           | 0   |
-| Stamina        | 15d3+25|
+| Stamina        | 40-70|
 | Strength       | 11-17    |
 | Dexterity      | 16-25    |
 | Intelligence   | 6-10    |

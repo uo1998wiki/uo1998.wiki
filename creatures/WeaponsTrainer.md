@@ -48,6 +48,6 @@ Random Upper Scroll (x2)
 ## Notes
 
 - **Alignment**: Neutral
-- **Notoriety**: !2d30+15
+- **Notoriety**: 17-75
 - **Difficulty**: N/A
 - **Spawn Region**: { WEAPONTRAINERSMALL 0 WEAPONTRAINERMEDIUM 0 WEAPONTRAINERLARGE 0 WEAPONTRAINER 0 }

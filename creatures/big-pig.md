@@ -8,9 +8,9 @@ big pig is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 6d4+35     |
+| Hit Points     | 41-59     |
 | Mana           | 0   |
-| Stamina        | 6d3+45|
+| Stamina        | 51-63|
 | Strength       | 31-61    |
 | Dexterity      | 47-77    |
 | Intelligence   | 27-57    |

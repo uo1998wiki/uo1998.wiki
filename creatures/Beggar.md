@@ -49,6 +49,6 @@ Random Upper Scroll (x2)
 ## Notes
 
 - **Alignment**: Neutral
-- **Notoriety**: !1d10+5
+- **Notoriety**: 6-15
 - **Difficulty**: N/A
 - **Spawn Region**: { CITY 0 BEGGARSMALL 0 BEGGARMEDIUM 0 BEGGARLARGE 0 BEGGAR 0 }

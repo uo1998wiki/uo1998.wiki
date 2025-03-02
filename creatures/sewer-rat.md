@@ -8,9 +8,9 @@ sewer rat is a creature found in the world of UO: 1998.
 
 | Stat           | Value    |
 |----------------|----------|
-| Hit Points     | 2d5+9     |
+| Hit Points     | 11-19     |
 | Mana           | 0   |
-| Stamina        | 1d10+35|
+| Stamina        | 36-45|
 | Strength       | 11-19    |
 | Dexterity      | 36-45    |
 | Intelligence   | 6-10    |

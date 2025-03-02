@@ -1,0 +1,52 @@
+# Mayor
+
+![Mayor](images/Mayor.png)
+
+Mayor is a creature found in the world of UO: 1998.
+
+## Stats
+
+| Stat           | Value    |
+|----------------|----------|
+| Hit Points     | 36-50     |
+| Mana           | 51-65   |
+| Stamina        | 36-50|
+| Strength       | 36-50    |
+| Dexterity      | 36-50    |
+| Intelligence   | 51-65    |
+| Damage         | N/A    |
+|  Armor Class    | N/A     |
+
+## Skills
+
+| Skill | Value |
+|-----------------------|-----------|
+| Tactics | 25.0-47.5 |
+| Resisting Spells | 25.0-47.5 |
+| Parrying | 25.0-47.5 |
+| Swordsmanship | 15.0-37.5 |
+| Mace Fighting | 15.0-37.5 |
+| Fencing | 15.0-37.5 |
+| Wrestling | 15.0-37.5 |
+
+
+## Equipment
+
+- Female Hair All Hair Colors 1
+- Fancy Shirt All Colors 1
+- Skirt All Colors 1
+- Random Boots
+- Sash Red Colors 1
+- Rich Backpack
+
+## Loot
+
+Random Coin Purse
+Random Upper Scroll (x2)
+
+## Notes
+
+- **Alignment**: Neutral
+- **Notoriety**: !2d30+55
+- **Difficulty**: N/A
+- **Spawn Region**: TOWNHALL

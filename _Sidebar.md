@@ -7,7 +7,7 @@
   - [Combat](Combat)
   - [Crafting](Crafting)
   - [Magic](Magic)
-  - Notoriety(Notoriety)
+  - [Notoriety](Notoriety)
 - **World of Britannia**
   - [Towns](Towns)
   - [Dungeons](Dungeons)

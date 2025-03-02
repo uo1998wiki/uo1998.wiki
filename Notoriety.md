@@ -18,11 +18,9 @@ Your notoriety score determines your title.
 | -121 to -127    | Dread Lord    | Dread Lady    |
 
 ## :star2: Raising Your Notoriety
-> Want to be known as a Lord of Britannia? You can increase your notoriety, but only 1 point will gain every 15 minutes.
-
-> ✅ Slay monsters and player killers (PKs)
-
-> ✅ Donate gold to high-notoriety NPCs (e.g., Healers)
+Want to be known as a Lord of Britannia? You can increase your notoriety, but only 1 point will gain every 15 minutes.
+- ✅ Slay monsters and player killers (PKs)
+- ✅ Donate gold to high-notoriety NPCs (e.g., Healers)
 
 ## :skull: Losing Your Notoriety
 Evil deeds have no limit—your notoriety can drop instantly if you engage in:

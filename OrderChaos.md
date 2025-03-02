@@ -3,11 +3,11 @@ In this era, Order/Chaos was not part of the guild system.
 Only Great Lords could join the Virtue Guard.
 
 ## How to Join:
-1️⃣ Once you are a Great Lord, find an Order or Chaos guard.
-    Order Guard → Located at Lord British’s Castle.
-    Chaos Guard → Located at Lord Blackthorn’s Castle.
-2️⃣ Say virtue guard to the guard.
-3️⃣ You will receive the appropriate Order or Chaos shield.
+- 1️⃣ Once you are a Great Lord, find an Order or Chaos guard.
+  -    Order Guard → Located at Lord British’s Castle.
+  -    Chaos Guard → Located at Lord Blackthorn’s Castle.
+- 2️⃣ Say virtue guard to the guard.
+- 3️⃣ You will receive the appropriate Order or Chaos shield.
 
 ## Order vs. Chaos Combat Rules:
 Order and Chaos can freely attack each other as long as their shield is equipped.

@@ -25,14 +25,14 @@ Your notoriety score determines your title.
 > ✅ Donate gold to high-notoriety NPCs (e.g., Healers)
 
 ## :skull: Losing Your Notoriety
-> Evil deeds have no limit—your notoriety can drop instantly if you engage in:
-> :x: Snooping and stealing
-> :x: Begging
-> :x: Killing positive notoriety NPCs or players
+Evil deeds have no limit—your notoriety can drop instantly if you engage in:
+- ❌  Snooping and stealing
+- ❌  Begging
+- ❌  Killing positive notoriety NPCs or players
 
 ## :construction: Town Safety & Guard Protection
-> - Players above Evil Lord (-100) are allowed inside towns and protected by guards.
-> - If they aren't criminals and you attack them in town, guards will instantly kill you.
-> - Outside of town, they can be attacked freely with no penalty.
-> - Dishonorable players appear grey, making it difficult to distinguish them from criminals. Be careful before attacking!
-> - Dread Lords will be killed by guards if they enter a guarded town.
+- Players above Evil Lord (-100) are allowed inside towns and protected by guards.
+- If they aren't criminals and you attack them in town, guards will instantly kill you.
+- Outside of town, they can be attacked freely with no penalty.
+- Dishonorable players appear grey, making it difficult to distinguish them from criminals. Be careful before attacking!
+- Dread Lords will be killed by guards if they enter a guarded town.

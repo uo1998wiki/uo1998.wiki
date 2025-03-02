@@ -35,12 +35,7 @@ BugKiller (Ragnar's PD char template) is a creature found in the world of UO: 19
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: N/A
 - **Notoriety**: N/A
-- **Difficulty**: N/A
-- **Spawn Region**: N/A

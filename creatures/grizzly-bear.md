@@ -33,12 +33,7 @@ grizzly bear is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Neutral
 - **Notoriety**: -125
-- **Difficulty**: 5
-- **Spawn Region**: { FORESTNEARTOWN 0 FORESTNOTNEARTOWN 0 DARKFOREST 0 DARKERFOREST 0 ZOO_FOREST 0 GRIZZLYSMALL 0 GRIZZLYMEDIUM 0 GRIZZLYLARGE 0 WINDFOREST 0 }

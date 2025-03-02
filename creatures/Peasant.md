@@ -39,12 +39,7 @@ Peasant is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Neutral
 - **Notoriety**: 1-10
-- **Difficulty**: N/A
-- **Spawn Region**: { CITY 0 FARM 0 PEASANTSMALL 0 PEASANTMEDIUM 0 PEASANTLARGE 0 PEASANT 0 }

@@ -33,12 +33,7 @@ jack rabbit is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Neutral
 - **Notoriety**: N/A
-- **Difficulty**: 2
-- **Spawn Region**: { DESERT 0 ZOO_DESERT 0 JRABBITSMALL 0 JRABBITMEDIUM 0 JRABBITLARGE 0 FORESTNOTNEARTOWN 0 }

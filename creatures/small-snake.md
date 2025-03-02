@@ -33,12 +33,7 @@ small snake is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Evil
 - **Notoriety**: -125
-- **Difficulty**: 2
-- **Spawn Region**: { RUINS 0 DESPISE 0 SWAMP 0 JUNGLE 0 FORESTNOTNEARTOWN 0 DESERT 0 ZOO_DUNGN 0 ZOO_DESERT 0 ZOO_SWAMP 0 ZOO_JUNGLE 0 NEWBIE 0 }

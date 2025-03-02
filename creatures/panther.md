@@ -33,12 +33,7 @@ panther is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Neutral
 - **Notoriety**: N/A
-- **Difficulty**: 3
-- **Spawn Region**: { ZOO_JUNGLE 0 PANTHERSMALL 0 PANTHERMEDIUM 0 PANTHERLARGE 0 JUNGLENEARTOWN 0 JUNGLENOTNEARTOWN 0 FORESTNEARTOWN 0 FORESTNOTNEARTOWN 0 DARKFOREST 0 WINDFOREST 0 }

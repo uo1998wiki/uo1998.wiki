@@ -33,12 +33,7 @@ corpser is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Chaotic
 - **Notoriety**: -125
-- **Difficulty**: 4
-- **Spawn Region**: { SWAMP 0 JUNGLE 0 ZOO_SWAMP 0 ZOO_JUNGLE 0 CORPSERSMALL 0 CORPSERMEDIUM 0 CORPSERLARGE 0 DARKERFOREST 0 DARKFOREST 0 }

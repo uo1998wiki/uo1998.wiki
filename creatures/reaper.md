@@ -34,12 +34,7 @@ reaper is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Chaotic
 - **Notoriety**: -125
-- **Difficulty**: 6
-- **Spawn Region**: { ZOO_FOREST 0 REAPERSMALL 0 REAPERMEDIUM 0 REAPERLARGE 0 DARKFOREST 0 DARKERFOREST 0 }

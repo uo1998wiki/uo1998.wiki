@@ -48,12 +48,7 @@ Brigand is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Neutral
 - **Notoriety**: -75--47
-- **Difficulty**: N/A
-- **Spawn Region**: { BRIGANDSMALL 0 BRIGANDMEDIUM 0 BRIGANDLARGE 0 BRIGAND 0 }

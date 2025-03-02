@@ -55,12 +55,7 @@ Fisherman is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Neutral
 - **Notoriety**: 17-75
-- **Difficulty**: N/A
-- **Spawn Region**: { DOCKS 0 FISHING 0 FISHERMAN 0 FISHERMANSMALL 0 FISHERMANMEDIUM 0 FISHERMANLARGE 0 FISHER 0 }

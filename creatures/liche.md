@@ -33,12 +33,7 @@ liche is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Evil
 - **Notoriety**: -125
-- **Difficulty**: 7
-- **Spawn Region**: { LICHSMALL 0 LICHMEDIUM 0 LICHLARGE 0 LICH 0 }

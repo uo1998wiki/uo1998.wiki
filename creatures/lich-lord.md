@@ -35,12 +35,7 @@ lich lord is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Evil
 - **Notoriety**: -125
-- **Difficulty**: N/A
-- **Spawn Region**: { ELDERLICHE 0 }

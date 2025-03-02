@@ -33,12 +33,7 @@ mountain goat is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Neutral
 - **Notoriety**: N/A
-- **Difficulty**: 2
-- **Spawn Region**: { MGOATSMALL 0 MGOATMEDIUM 0 MGOATLARGE 0 FORESTNOTNEARTOWN 0 MOUNTAIN 0 }

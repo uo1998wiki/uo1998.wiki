@@ -75,12 +75,7 @@ Fur Trader is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Neutral
 - **Notoriety**: 17-75
-- **Difficulty**: N/A
-- **Spawn Region**: { FURRIER 0 FURTRADER 0 TANNER 0 }

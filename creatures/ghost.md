@@ -33,12 +33,7 @@ ghost is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Evil
 - **Notoriety**: -125
-- **Difficulty**: 6
-- **Spawn Region**: { RUINS 0 CEMETERYEASY 0 CEMETERYHARD 0 GHOSTSMALL 0 GHOSTMEDIUM 0 GHOSTLARGE 0 DARKERFOREST 0 FORESTNOTNEARTOWN 0 GHOST 0 CEMETERY 0 }

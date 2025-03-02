@@ -33,12 +33,7 @@ giant rat is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Evil
 - **Notoriety**: -125
-- **Difficulty**: 3
-- **Spawn Region**: { DUNGN 0 ZOO_DUNGN 0 GIANTRATSMALL 0 GIANTRATMEDIUM 0 GIANTRATLARGE 0 }

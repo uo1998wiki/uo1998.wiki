@@ -33,12 +33,7 @@ sewer rat is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Evil
 - **Notoriety**: -125
-- **Difficulty**: 2
-- **Spawn Region**: { FORESTNOTNEARTOWN 0 DUNGN 0 ZOO_DUNGN 0 SEWERRATSMALL 0 SEWERRATMEDIUM 0 SEWERRATLARGE 0 }

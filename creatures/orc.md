@@ -35,12 +35,7 @@ orc is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Evil
 - **Notoriety**: -125
-- **Difficulty**: 5
-- **Spawn Region**: { ZOO_FOREST 0 ORCSMALL 0 ORCMEDIUM 0 ORCLARGE 0 DARKFOREST 0 DARKERFOREST 0 FORESTNOTNEARTOWN 0 FORESTNEARTOWN 0 WINDFOREST 0 ORCCAMP 0 ORC 0 }

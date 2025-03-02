@@ -43,12 +43,7 @@ Beggar is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Neutral
 - **Notoriety**: 6-15
-- **Difficulty**: N/A
-- **Spawn Region**: { CITY 0 BEGGARSMALL 0 BEGGARMEDIUM 0 BEGGARLARGE 0 BEGGAR 0 }

@@ -41,12 +41,7 @@ Sailor is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Neutral
 - **Notoriety**: 17-75
-- **Difficulty**: N/A
-- **Spawn Region**: { CUSTOMS 0 DOCKS 0 SAILORSMALL 0 SAILORMEDIUM 0 SAILORLARGE 0 SAILOR 0 }

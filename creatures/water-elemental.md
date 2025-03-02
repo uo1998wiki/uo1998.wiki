@@ -34,12 +34,7 @@ water elemental is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Evil
 - **Notoriety**: -125
-- **Difficulty**: 7
-- **Spawn Region**: { OCEAN 0 WATERELEMENTALSMALL 0 WATERELEMENTALMEDIUM 0 WATERELEMENTALLARGE 0 DARKFOREST 0 WATERELEMENTAL 0 }

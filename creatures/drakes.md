@@ -33,12 +33,7 @@ drakes is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Evil
 - **Notoriety**: -125
-- **Difficulty**: 7
-- **Spawn Region**: { DRAGON 0 DRAKE 0 DARKESTFOREST }

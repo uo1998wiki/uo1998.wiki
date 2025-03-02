@@ -33,12 +33,7 @@ dog is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Neutral
 - **Notoriety**: N/A
-- **Difficulty**: 1
-- **Spawn Region**: { FARM 0 CITY 0 DOGSMALL 0 DOGMEDIUM 0 DOGLARGE 0 FORESTNEARTOWN 0 NEWBIE 0 WINDFOREST 0 }

@@ -33,12 +33,7 @@ polar bear is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Neutral
 - **Notoriety**: N/A
-- **Difficulty**: 5
-- **Spawn Region**: { ARCTIC 0 ZOO_ARCTIC 0 PBEARSMALL 0 PBEARMEDIUM 0 PBEARLARGE 0 }

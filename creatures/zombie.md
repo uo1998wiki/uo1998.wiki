@@ -33,12 +33,7 @@ zombie is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Evil
 - **Notoriety**: -125
-- **Difficulty**: 4
-- **Spawn Region**: { CEMETERYEASY 0 CEMETERYHARD 0 CEMETERY 0 ZOO_DUNGN 0 ZOMBIESMALL 0 ZOMBIEMEDIUM 0 ZOMBIELARGE 0 FORESTNOTNEARTOWN 0 ZOMBIE 0 }

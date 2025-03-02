@@ -42,12 +42,7 @@ Miner GuildMaster is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Neutral
 - **Notoriety**: 35-75
-- **Difficulty**: N/A
-- **Spawn Region**: { MINERSGUILD 0 MINEGUILD 0 }

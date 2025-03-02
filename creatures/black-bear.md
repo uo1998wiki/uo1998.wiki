@@ -33,12 +33,7 @@ black bear is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Neutral
 - **Notoriety**: N/A
-- **Difficulty**: 3
-- **Spawn Region**: { ZOO_FOREST 0 BEARSMALL 0 BEARMEDIUM 0 BEARLARGE 0 FORESTNEARTOWN 0 FORESTNOTNEARTOWN 0 DARKFOREST 0 DARKERFOREST 0 DARKESTFOREST 0 WINDFOREST 0 }

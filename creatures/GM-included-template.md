@@ -38,12 +38,7 @@ GM included template is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Good
 - **Notoriety**: 100-100
-- **Difficulty**: N/A
-- **Spawn Region**: N/A

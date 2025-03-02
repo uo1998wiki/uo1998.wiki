@@ -33,12 +33,7 @@ slimes is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Evil
 - **Notoriety**: -125
-- **Difficulty**: 2
-- **Spawn Region**: { DUNGN 0 ZOO_DUNGN 0 SLIMESMALL 0 SLIMEMEDIUM 0 SLIMELARGE 0 SLIME 0 }

@@ -48,12 +48,7 @@ City Guard is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Good
 - **Notoriety**: 100-100
-- **Difficulty**: N/A
-- **Spawn Region**: { LBCASTLE 0 CITY 0 BANK 0 GUARDSMALL 0 GUARDMEDIUM 0 GUARDLARGE 0 GUARD 0 }

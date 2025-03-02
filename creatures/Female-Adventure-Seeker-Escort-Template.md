@@ -42,12 +42,7 @@ Female Adventure Seeker Escort Template is a creature found in the world of UO: 
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Neutral
 - **Notoriety**: 40-100
-- **Difficulty**: N/A
-- **Spawn Region**: { CITY 0 }

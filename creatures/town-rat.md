@@ -33,12 +33,7 @@ town rat is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Neutral
 - **Notoriety**: -125
-- **Difficulty**: 1
-- **Spawn Region**: { RUINS 0 CITY 0 DOCKS 0 TOWNRATSMALL 0 TOWNRATMEDIUM 0 TOWNRATLARGE 0 FORESTNOTNEARTOWN 0 NEWBIE 0 }

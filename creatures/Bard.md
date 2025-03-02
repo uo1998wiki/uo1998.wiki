@@ -44,12 +44,7 @@ Bard is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Neutral
 - **Notoriety**: 17-75
-- **Difficulty**: N/A
-- **Spawn Region**: { TAVERN 0 CITY 0 BARDSMALL 0 BARDMEDIUM 0 BARDLARGE 0 BARD 0 }

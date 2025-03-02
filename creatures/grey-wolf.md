@@ -33,12 +33,7 @@ grey wolf is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Neutral
 - **Notoriety**: N/A
-- **Difficulty**: 3
-- **Spawn Region**: { DARKERFOREST 0 DARKFOREST 0 FORESTNOTNEARTOWN 0 ZOO_FOREST 0 GWOLFSMALL 0 GWOLFMEDIUM 0 GWOLFLARGE 0 }

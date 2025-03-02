@@ -33,12 +33,7 @@ headless is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Evil
 - **Notoriety**: -125
-- **Difficulty**: 3
-- **Spawn Region**: { DESPISE 0 MOUNTAIN 0 ZOO_DUNGN 0 HEADLESSSMALL 0 HEADLESSMEDIUM 0 HEADLESSLARGE 0 DARKERFOREST 0 FORESTNOTNEARTOWN 0 HEADLESS 0 }

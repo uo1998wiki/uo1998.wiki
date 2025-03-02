@@ -33,12 +33,7 @@ giant scorpion is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Evil
 - **Notoriety**: -125
-- **Difficulty**: 5
-- **Spawn Region**: { SHAME 0 DESPISE 0 DESERT 0 ZOO_DESERT 0 SCORPIONSMALL 0 SCORPIONMEDIUM 0 SCORPIONLARGE 0 SCORPION 0 }

@@ -34,12 +34,7 @@ gazer is a creature found in the world of UO: 1998.
 
 ## Loot
 
-Random Coin Purse
-Random Upper Scroll (x2)
-
 ## Notes
 
 - **Alignment**: Evil
 - **Notoriety**: -125
-- **Difficulty**: 6
-- **Spawn Region**: { ZOO_DUNGN 0 GAZERSMALL 0 GAZERMEDIUM 0 GAZERLARGE 0 DARKFOREST 0 GAZER 0 }

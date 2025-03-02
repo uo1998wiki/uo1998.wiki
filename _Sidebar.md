@@ -8,6 +8,7 @@
   - [Crafting](Crafting)
   - [Magic](Magic)
   - [Notoriety](Notoriety)
+  - [Order/Chaos System](OrderChaos)
 - **World of Britannia**
   - [Towns](Towns)
   - [Dungeons](Dungeons)

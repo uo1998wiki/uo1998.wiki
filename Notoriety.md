@@ -1,6 +1,6 @@
 Notoriety represents your reputation in Britannia. Whether you uphold justice or embrace villainy, your actions will shape how NPCs and players react to you.
 
-## :medal: Notoriety Titles
+## 🎖️ Notoriety Titles
 Your notoriety score determines your title.
 
 Notoriety       Male Title        Female Title  

@@ -19,8 +19,8 @@ Your notoriety score determines your title.
 
 ## :star2: Raising Your Notoriety
 > Want to be known as a Lord of Britannia? You can increase your notoriety, but only 1 point will gain every 15 minutes.
-> :heavy_check_mark: Slay monsters and player killers (PKs)
-> :heavy_check_mark: Donate gold to high-notoriety NPCs (e.g., Healers)
+> ✅ Slay monsters and player killers (PKs)
+> ✅ Donate gold to high-notoriety NPCs (e.g., Healers)
 
 ## :skull: Losing Your Notoriety
 > Evil deeds have no limit—your notoriety can drop instantly if you engage in:

@@ -1,6 +1,7 @@
 # UO: 1998 Navigation
 
 - [Home](Home)
+- [Version 2.0 Patch Notes](Version-2.0-Patch-Notes)
 - [Getting Started](Getting-Started)
 - **Game Mechanics**
   - [Skills](Skills)

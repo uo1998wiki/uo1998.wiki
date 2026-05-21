@@ -58,7 +58,7 @@ The following skills have been individually ported and pinned to May 1998 behavi
 
 ## NPC Conversation System — New
 
-We previously had the basics in place. Now now NPCs now have a fully ported conversation engine based on the UO:Demo `human.m` script. This is a major change to how NPCs feel and behave.
+We previously had the basics in place. Now NPCs have a fully ported conversation engine based on the UO:Demo `human.m` script. This is a major change to how NPCs feel and behave.
 
 - **Greeting system** — NPCs will greet you when you approach them within range, just as they did in 1998.
 - **Personal space** — NPCs react when you stand too close or in their way.

@@ -91,7 +91,6 @@ The criminal and guard system has been rebuilt from May 1998 source.
 
 - **Bounty board** — Players can post bounties on murderers. The full bounty board UI and interaction flow is ported from May 1998.
 - **Bounty claiming** — Guards accept player heads in exchange for bounty rewards, via the May 1998 `bountyclaim.m` flow.
-- **Bounty info carrier** — The bounty information carrier NPC flow is implemented.
 - **PK post (Recent Killings bulletin board)** — After a murder, a post automatically appears on town bulletin boards.
 - **Murderer death penalty** — On death, murderers suffer stat/skill penalties per the May 1998 `bountymark.death` trigger.
 

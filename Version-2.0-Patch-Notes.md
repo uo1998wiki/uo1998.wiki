@@ -4,7 +4,7 @@
 
 ## Announcement
 
-UO: 1998 has always had one goal to be a faithful May 1998 server. We've been working toward that for a long time, using the UO Demo as our primary reference for countless systems, and we've gotten close. But "close" isn't the same as *exact*. OUO is a project released by Draxinar, which provides us exact, byte-for-byte C code showing how a May 1998 Ultima Online server actually operated. Now we have the ability to become a complete, faithful replica of a May 1998 server. With that we are announcing Version 2.0.
+UO: 1998 has always had one goal to be a faithful May 1998 server. We've been working toward that for a long time, using the UO Demo as our primary reference for countless systems, and we've gotten close. But "close" isn't the same as *exact*. [OUO](https://github.com/draxinar/ouo/) is a project released by Draxinar, which provides us exact, byte-for-byte C code showing how a May 1998 Ultima Online server actually operated. Now we have the ability to become a complete, faithful replica of a May 1998 server. With that we are announcing Version 2.0.
 
 **These changes are now live on Test Center. We'll be running Test Center for 2–3 weeks before going live.**
 
@@ -19,13 +19,6 @@ With AI tooling, we were able to take the OUO May 1998 C99 source and systematic
 The methodology is what makes us confident in this release. We built a **cross-binary test harness** that runs scenarios against both UO: 1998 and the May 1998 binary simultaneously, then compares their output event-by-event. Both outputs are required to match, so we know our C# port is behaviorally identical to the original C code.
 
 We currently have **over 3,100 automated tests** across four test suites covering skills, loot, combat, NPC behavior, the crime system, guard AI, the region engine, line of sight, and more. The majority of these are pinned to OUO output directly, ensuring that what you're playing is the exact same thing to playing a May 1998 server.
-
----
-
-### Special Thanks
-
-- A huge thank you to Draxinar and the OUO decompilation project. We began our own UO Demo decompilation effort in March 2026, recognizing that the work Derrick and Batlin started at uo98.org in 2009-2012 could move dramatically faster with AI tooling. When OUO dropped with the full OSI May 1998 source, it changed the trajectory of UO: 1998 entirely. Releasing actual OSI May 1998 source code to the community is incredible, and thank you for that.
-- Thank you to @Sage, who has contributed to the decompilation effort and done remarkable work getting era-accurate Assistants running on UO:1998. And a special thank you to @Rade for the incredibly having a copy of UOAssist version 1.25.36b dated December 26, 1998.
 
 ---
 
